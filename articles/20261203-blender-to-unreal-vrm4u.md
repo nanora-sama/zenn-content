@@ -23,6 +23,10 @@ https://x.com/hayashimon1/status/2124647333329862986
 
 ## 結果
 
+完成した動画はこちらです。
+
+https://youtu.be/kB8En2-3uuE
+
 ![同じフレーム。左が Blender EEVEE、右が Unreal Engine 5.8](/images/20261203-blender-to-unreal-vrm4u/hit_cmp.jpg)
 
 同じフレームを両方で書き出したものです。左が Blender、右が Unreal です。
