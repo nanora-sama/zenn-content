@@ -3,7 +3,7 @@ title: "Blenderで作ったVRMの短編を、Unreal Engine 5.8とVRM4Uでレン�
 emoji: "🎬"
 type: "tech"
 topics: ["unrealengine", "blender", "vrm", "vrm4u", "claudecode"]
-published: false
+published: true
 ---
 
 > **TL;DR**
