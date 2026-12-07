@@ -151,3 +151,4 @@ Blender で `hide_viewport` をキーで切り替えて隠した物は、隠れ�
 - トーンカーブを切るなら、キャラのマテリアルの `FilmicTonemapInvWeight` も 0 にする
 - 被写界深度を使わないカットでも、ピントの距離をキャラに合わせる
 - 画面なしで起動するなら `-unattended -nosourcecontrol` と、ログが止まったら落とす見張りを入れる
+
